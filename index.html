@@ -1,128 +1,262 @@
-
 <!DOCTYPE html>
 <html lang="hi">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#321508">
 
-<title>Wedding Ghodi Booking</title>
+<title>Praveen Ad Agency | Meta Ads Services</title>
 
 <style>
 *{
- margin:0;
- padding:0;
- box-sizing:border-box;
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:system-ui,sans-serif;
 }
 
 body{
- font-family:Arial,sans-serif;
- background:#211006;
- color:white;
- padding:15px;
+  background:#eef2ff;
+  color:#152040;
 }
 
 .container{
- max-width:380px;
- margin:20px auto;
- background:#3b1e0d;
- border:1px solid #c99a42;
- border-radius:18px;
- overflow:hidden;
- text-align:center;
- padding-bottom:22px;
+  max-width:500px;
+  margin:auto;
+  background:white;
+  min-height:100vh;
+  padding-bottom:115px;
+}
+
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:10px;
+  padding:18px;
+  background:white;
+}
+
+.logo{
+  font-size:19px;
+  font-weight:800;
+  color:#3435bd;
+}
+
+.call{
+  background:#eef0ff;
+  color:#3435bd;
+  padding:10px;
+  border-radius:10px;
+  text-decoration:none;
+  font-size:13px;
+  font-weight:bold;
 }
 
 .hero{
- background:linear-gradient(135deg,#713b13,#2b1408);
- padding:25px 15px;
+  background:linear-gradient(135deg,#101747,#4937dc);
+  padding:32px 20px;
+  color:white;
+  text-align:center;
 }
 
-.hero img{
- width:125px;
- height:125px;
- object-fit:cover;
- border-radius:50%;
- border:4px solid #e9bd58;
- margin-bottom:15px;
+.badge{
+  display:inline-block;
+  background:#ffffff20;
+  padding:8px 16px;
+  border-radius:30px;
+  font-size:12px;
+  font-weight:bold;
+  margin-bottom:18px;
 }
 
-h1{
- color:#ffda83;
- font-size:25px;
- margin-bottom:10px;
+.hero h1{
+  font-size:29px;
+  line-height:1.4;
+  font-weight:800;
 }
 
-.subtitle{
- font-size:14px;
- color:#fff0d0;
+.highlight{
+  color:#70ffbd;
 }
 
-.content{
- padding:20px;
+.hero p{
+  font-size:15px;
+  line-height:1.7;
+  margin:15px 0;
+  color:#e6e9ff;
 }
 
-.content h2{
- color:#ffcf69;
- font-size:19px;
- margin-bottom:12px;
+.hero-btn{
+  display:block;
+  background:#087c46;
+  color:white;
+  padding:15px;
+  border-radius:12px;
+  font-weight:bold;
+  text-decoration:none;
+  margin-top:20px;
 }
 
-.description{
- color:#f5e6d2;
- font-size:14px;
- line-height:1.7;
- margin-bottom:18px;
+.section{
+  padding:22px 16px;
+}
+
+.section h2{
+  font-size:22px;
+  text-align:center;
+  margin-bottom:8px;
+}
+
+.sub{
+  text-align:center;
+  color:#64748b;
+  font-size:14px;
+  margin-bottom:20px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10px;
+}
+
+.business{
+  background:#f8faff;
+  border:1.5px solid #e0e5f5;
+  border-radius:15px;
+  padding:16px 5px;
+  text-align:center;
+  cursor:pointer;
+  font-size:14px;
+  font-weight:600;
+  color:#152040;
+  transition:0.2s;
+}
+
+.business span{
+  display:block;
+  font-size:28px;
+  margin-bottom:8px;
+}
+
+.business.active{
+  background:#e9edff;
+  border-color:#4338ca;
+  color:#4338ca;
 }
 
 .services{
- background:#281306;
- padding:15px;
- border-radius:12px;
- text-align:left;
- margin-bottom:20px;
+  margin:0 16px;
+  background:#f1f4ff;
+  padding:20px;
+  border-radius:18px;
+}
+
+.services h2{
+  font-size:20px;
+  margin-bottom:15px;
 }
 
 .services p{
- margin:10px 0;
- font-size:14px;
+  font-size:15px;
+  margin:13px 0;
+  font-weight:500;
 }
 
-/* CALL BUTTON */
-.call-btn{
- display:flex;
- align-items:center;
- justify-content:center;
- gap:10px;
- width:100%;
- background:linear-gradient(135deg,#20c46b,#078b43);
- color:white;
- padding:16px 10px;
- text-decoration:none;
- border-radius:12px;
- font-size:20px;
- font-weight:bold;
- box-shadow:0 5px 15px #0005;
- transition:0.3s;
+.form{
+  padding:24px 16px;
 }
 
-.call-btn:hover{
- transform:scale(1.03);
- background:#078b43;
+.form h2{
+  font-size:21px;
+  margin-bottom:15px;
 }
 
-.number{
- margin-top:14px;
- color:#ffdb8a;
- font-size:18px;
- font-weight:bold;
+label{
+  display:block;
+  font-size:14px;
+  font-weight:600;
+  margin-bottom:6px;
+}
+
+input,select{
+  width:100%;
+  padding:15px;
+  border:1px solid #d8deed;
+  border-radius:12px;
+  margin-bottom:14px;
+  font-size:16px;
+  background:white;
+  color:#152040;
+}
+
+input:focus,select:focus{
+  outline:2px solid #6366f1;
+}
+
+.whatsapp{
+  display:block;
+  width:100%;
+  background:#087c46;
+  color:white;
+  border:none;
+  padding:17px;
+  font-size:17px;
+  font-weight:bold;
+  border-radius:14px;
+  cursor:pointer;
+  text-align:center;
+  text-decoration:none;
+}
+
+.note{
+  text-align:center;
+  font-size:12px;
+  color:#64748b;
+  margin-top:12px;
 }
 
 .footer{
- font-size:11px;
- color:#d5c0a5;
- margin:18px 15px 0;
- line-height:1.6;
+  text-align:center;
+  padding:20px;
+  background:#101747;
+  color:white;
+  line-height:1.8;
+  font-size:14px;
+}
+
+.bottom{
+  position:fixed;
+  bottom:0;
+  left:50%;
+  transform:translateX(-50%);
+  width:100%;
+  max-width:500px;
+  background:white;
+  padding:12px 15px;
+  padding-bottom:calc(12px + env(safe-area-inset-bottom));
+  box-shadow:0 -5px 20px #00000015;
+  z-index:100;
+}
+
+.bottom p{
+  font-size:12px;
+  text-align:center;
+  color:#64748b;
+  margin-top:6px;
+}
+
+@media(max-width:350px){
+  .hero h1{
+    font-size:24px;
+  }
+  .business{
+    font-size:12px;
+  }
+  .logo{
+    font-size:17px;
+  }
 }
 </style>
 </head>
@@ -131,56 +265,308 @@ h1{
 
 <div class="container">
 
- <div class="hero">
+  <header class="header">
+    <div class="logo">Praveen Ad Agency</div>
+    <a href="tel:+919256777139" class="call">
+      📞 9256777139
+    </a>
+  </header>
 
-  <img src="ghodi.jpg" alt="Wedding Ghodi">
+  <section class="hero">
 
-  <h1>WEDDING GHODI</h1>
+    <div class="badge">
+      FACEBOOK & INSTAGRAM ADS
+    </div>
 
-  <p class="subtitle">
-   शादी विवाह एवं सभी शुभ अवसरों के लिए
-  </p>
+    <h1>
+      अपने बिजनेस को
+      <span class="highlight">डिजिटल बनाइए</span>
+      और नए कस्टमर्स तक पहुँचिए!
+    </h1>
 
- </div>
+    <p>
+      Meta Ads के जरिए अपने बिजनेस की
+      Leads, Enquiries और Sales बढ़ाने के लिए
+      आज ही अपनी मार्केटिंग शुरू कीजिए।
+    </p>
 
- <div class="content">
+    <a href="#business" class="hero-btn">
+      अपना बिजनेस चुनें ↓
+    </a>
 
-  <h2>घोड़ी बुकिंग सेवा</h2>
+  </section>
 
-  <p class="description">
-   शादी, विवाह, बारात एवं सभी प्रकार के
-   फंक्शन के लिए घोड़ी बुकिंग की सुविधा।
-   अपनी बुकिंग और जानकारी के लिए आज ही कॉल करें।
-  </p>
+  <section class="section" id="business">
 
-  <div class="services">
+    <h2>आपका बिजनेस क्या है?</h2>
 
-   <p>🐎 शादी विवाह के लिए घोड़ी</p>
-   <p>🎉 बारात एवं शुभ अवसर</p>
-   <p>💍 Wedding Function Booking</p>
-   <p>📞 फोन पर बुकिंग की जानकारी</p>
+    <p class="sub">
+      नीचे अपनी बिजनेस कैटेगरी चुनें
+    </p>
+
+    <div class="grid">
+
+      <button class="business" data-name="Dental Clinic">
+        <span>🦷</span>
+        Dental Clinic
+      </button>
+
+      <button class="business" data-name="Hospital">
+        <span>🏥</span>
+        Hospital
+      </button>
+
+      <button class="business" data-name="Real Estate">
+        <span>🏠</span>
+        Real Estate
+      </button>
+
+      <button class="business" data-name="Gym & Fitness">
+        <span>🏋️</span>
+        Gym & Fitness
+      </button>
+
+      <button class="business" data-name="Coaching Institute">
+        <span>🎓</span>
+        Coaching Institute
+      </button>
+
+      <button class="business" data-name="Solar Company">
+        <span>☀️</span>
+        Solar Company
+      </button>
+
+      <button class="business" data-name="Interior Design">
+        <span>🛋️</span>
+        Interior Design
+      </button>
+
+      <button class="business" data-name="Salon & Beauty">
+        <span>💇</span>
+        Salon & Beauty
+      </button>
+
+      <button class="business" data-name="E-Commerce">
+        <span>🛍️</span>
+        E-Commerce
+      </button>
+
+      <button class="business" data-name="Manufacturing">
+        <span>🏭</span>
+        Manufacturing
+      </button>
+
+      <button class="business" data-name="Other Business">
+        <span>💼</span>
+        Other Business
+      </button>
+
+    </div>
+
+  </section>
+
+  <section class="services">
+
+    <h2>हमारी Meta Ads Services</h2>
+
+    <p>✅ Facebook Ads Campaign</p>
+    <p>✅ Instagram Ads Campaign</p>
+    <p>✅ WhatsApp Lead Generation</p>
+    <p>✅ Audience Targeting</p>
+    <p>✅ Creative Design</p>
+    <p>✅ Campaign Optimization</p>
+    <p>✅ Performance Reporting</p>
+
+  </section>
+
+  <section class="form">
+
+    <h2>अपने बिजनेस का प्लान जानें</h2>
+
+    <label for="name">आपका नाम</label>
+    <input
+      type="text"
+      id="name"
+      placeholder="Enter Your Name"
+      maxlength="60"
+    >
+
+    <label for="company">बिजनेस का नाम</label>
+    <input
+      type="text"
+      id="company"
+      placeholder="Business Name"
+      maxlength="80"
+    >
+
+    <label for="city">आपका शहर</label>
+    <input
+      type="text"
+      id="city"
+      placeholder="Enter Your City"
+      maxlength="60"
+    >
+
+    <label for="budget">Monthly Ads Budget</label>
+
+    <select id="budget">
+      <option value="">Select Your Budget</option>
+      <option>₹5,000 से कम</option>
+      <option>₹5,000 - ₹10,000</option>
+      <option>₹10,000 - ₹20,000</option>
+      <option>₹20,000 - ₹50,000</option>
+      <option>₹50,000 से अधिक</option>
+      <option>अभी तय नहीं किया</option>
+    </select>
+
+    <a class="whatsapp chat-link"
+       href="https://wa.me/919256777139">
+      💬 Get Plan on WhatsApp
+    </a>
+
+    <p class="note">
+      सभी जानकारी वैकल्पिक है। WhatsApp पर
+      Send दबाने के बाद ही जानकारी हमें मिलेगी।
+    </p>
+
+  </section>
+
+  <footer class="footer">
+
+    <h3>Praveen Ad Agency</h3>
+
+    <p>Meta Ads & Lead Generation</p>
+
+    <p>📞 +91 9256777139</p>
+
+    <p>Jaipur, Rajasthan</p>
+
+    <p>© 2026 Praveen Ad Agency</p>
+
+  </footer>
+
+  <div class="bottom">
+
+    <a class="whatsapp chat-link"
+       href="https://wa.me/919256777139">
+      💬 WhatsApp पर बात करें →
+    </a>
+
+    <p>अपने बिजनेस के लिए Ads Plan जानें</p>
 
   </div>
-
-  <!-- DIRECT CALL BUTTON -->
-
-  <a href="tel:+917728984029" class="call-btn">
-   <span>📞</span>
-   <span>अभी कॉल करें</span>
-  </a>
-
-  <div class="number">
-   7728984029
-  </div>
-
- </div>
-
- <p class="footer">
-  आपकी शादी और शुभ अवसर को खास बनाने के लिए
-  घोड़ी बुकिंग सेवा।
- </p>
 
 </div>
+
+<script>
+
+const phoneNumber = "919256777139";
+
+let selectedBusiness = "";
+
+const businessButtons =
+  document.querySelectorAll(".business");
+
+businessButtons.forEach(function(button){
+
+  button.setAttribute("aria-pressed","false");
+
+  button.addEventListener("click",function(){
+
+    const previous = selectedBusiness;
+
+    businessButtons.forEach(function(item){
+      item.classList.remove("active");
+      item.setAttribute("aria-pressed","false");
+    });
+
+    if(previous === this.dataset.name){
+
+      selectedBusiness = "";
+
+    }else{
+
+      this.classList.add("active");
+      this.setAttribute("aria-pressed","true");
+
+      selectedBusiness = this.dataset.name;
+
+    }
+
+    updateWhatsApp();
+
+  });
+
+});
+
+function updateWhatsApp(){
+
+  const name =
+    document.getElementById("name").value.trim();
+
+  const company =
+    document.getElementById("company").value.trim();
+
+  const city =
+    document.getElementById("city").value.trim();
+
+  const budget =
+    document.getElementById("budget").value;
+
+  let message =
+    "Hello Praveen Ad Agency! 👋\\n\\n";
+
+  message +=
+    "मुझे अपने बिजनेस के लिए Meta Ads चलवाने हैं।\\n\\n";
+
+  if(name){
+    message += "Name: " + name + "\\n";
+  }
+
+  if(selectedBusiness){
+    message += "Business Type: " +
+      selectedBusiness + "\\n";
+  }
+
+  if(company){
+    message += "Business Name: " +
+      company + "\\n";
+  }
+
+  if(city){
+    message += "City: " + city + "\\n";
+  }
+
+  if(budget){
+    message += "Monthly Budget: " +
+      budget + "\\n";
+  }
+
+  message +=
+    "\\nकृपया मुझे अपने Meta Ads Plans और Pricing की जानकारी दें।";
+
+  const whatsappURL =
+    "https://wa.me/" +
+    phoneNumber +
+    "?text=" +
+    encodeURIComponent(message.replace(/\\n/g, "\n"));
+
+  document.querySelectorAll(".chat-link")
+    .forEach(function(link){
+
+      link.href = whatsappURL;
+
+    });
+
+}
+
+document.addEventListener("input",updateWhatsApp);
+document.addEventListener("change",updateWhatsApp);
+window.addEventListener("pageshow",updateWhatsApp);
+
+updateWhatsApp();
+
+</script>
 
 </body>
 </html>
